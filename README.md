@@ -2,7 +2,7 @@
 
 This project implements a Deep Research Agent (G3) using **n8n** for visual orchestration and memory routing, alongside a **custom Python backend** to enforce strict token limitations via a "Summarization Cascade."
 
-## Why this Architecture? (The "Forward Deployed Engineer" Approach)
+## Why this Architecture? 
 While n8n is fantastic for rapidly wiring up chat interfaces and basic routing, its default tools (like "Web Search") lack the granular control required to enforce strict constraints (like a <2,500 token limit). If you dump a raw website's HTML into an n8n Agent, the LLM will crash or rapidly exhaust context windows.
 
 This hybrid approach demonstrates pragmatism:
@@ -11,8 +11,7 @@ This hybrid approach demonstrates pragmatism:
 
 ## Initial Setup
 
-1. Copy `.env.example` to a new file named `.env`
-2. Insert your Google Gemini API Key inside `.env`:
+1. Insert your Google Gemini API Key inside `.env`:
    ```text
    GEMINI_API_KEY=your_real_key_here
    ```
